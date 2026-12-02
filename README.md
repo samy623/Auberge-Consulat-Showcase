@@ -1,5 +1,7 @@
 # L'Auberge et le Consulat
 
+*[English version](https://github.com/samy623/Inn-Consulate-Showcase)*
+
 Projet de session du cours GLO-4002, Qualité et métriques du logiciel (Université Laval, automne 2026), réalisé en équipe de 9.
 
 > Le code source appartient au cours et reste privé. Ce dépôt présente l'architecture, les pratiques de l'équipe et ma contribution.
